@@ -1,0 +1,9 @@
+# never commit real secrets
+.env
+# node
+node_modules
+npm-debug.log*
+# macOS noise
+.DS_Store
+# editor
+.vscode/
